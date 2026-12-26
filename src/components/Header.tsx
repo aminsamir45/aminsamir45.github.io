@@ -9,6 +9,7 @@ const pages = [
   { name: 'Bio', href: '/bio/' },
   { name: 'Experience', href: '/#experience' },
   { name: 'Open source', href: '/open-source/' },
+  { name: 'Blog', href: '/blog/' },
 ]
 
 export default function Header() {
