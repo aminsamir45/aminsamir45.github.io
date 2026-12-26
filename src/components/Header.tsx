@@ -6,9 +6,10 @@ import { usePathname } from 'next/navigation'
 import { RESUME } from '@/data'
 
 const pages = [
-  { name: 'Bio', href: '/bio/' },
-  { name: 'Experience', href: '/#experience' },
-  { name: 'Open source', href: '/open-source/' },
+  { name: 'Bio', href: '/' },
+  { name: 'Experience', href: '/experience/' },
+  { name: 'Projects', href: '/projects/' },
+  { name: 'Blog', href: '/blog/' },
 ]
 
 export default function Header() {

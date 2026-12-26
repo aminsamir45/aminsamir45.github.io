@@ -98,3 +98,26 @@ export const projects: Repo[] = [
     description: 'A comparison of attention, feed-forward, and two-layer LSTM architectures on modular arithmetic grokking tasks.',
   },
 ]
+
+export type Post = { title: string; date: string; description: string; href: string }
+
+export const posts: Post[] = [
+  {
+    title: 'Weave Router scores 54.5% on Terminal-Bench 4.0',
+    date: '2026-11-24',
+    description: 'Our Terminal-Bench 4.0 results in Claude Code and Codex, with cost and quality broken out and how we measured them.',
+    href: 'https://weaveos.com/blog/weave-router-tops-routers-on-terminal-bench',
+  },
+  {
+    title: 'Jev for coding routers: why Weave uses session state',
+    date: '2026-09-23',
+    description: 'What our routing experiments taught us about Jev, prompt classification, and session state.',
+    href: 'https://weaveos.com/blog/why-you-shouldnt-use-jev-for-coding-agents-and-routing',
+  },
+  {
+    title: 'How We Turn Your Github, Linear, and Cursor Data Into Actionable Data',
+    date: '2025-11-05',
+    description: 'Building Wooly, a deep research agent that answers questions about an engineering team’s productivity.',
+    href: 'https://weaveos.com/blog/building-the-deep-research-agent-turning-engineering-data-into-intelligence',
+  },
+]
