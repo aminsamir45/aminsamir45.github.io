@@ -10,9 +10,7 @@ export const metadata: Metadata = {
 export default function Bio() {
   return (
     <>
-      <div className="page-head">
-        <h1>Bio</h1>
-      </div>
+      <h1 className="sr-only">About Samir Amin</h1>
       <div className="bio">
         <div className="prose">
           <p className="lede">
@@ -50,14 +48,8 @@ export default function Bio() {
         </dl>
       </div>
       <div className="photos">
-        <figure>
-          <Image src="/photos/running.jpg" alt="Samir racing in an MIT jersey" width={1200} height={1021} />
-          <figcaption>Racing for MIT at the 2023 NEWMAC Championships</figcaption>
-        </figure>
-        <figure>
-          <Image src="/photos/trumpet.jpg" alt="Samir playing trumpet between two saxophonists" width={976} height={867} />
-          <figcaption>On trumpet, behind a poker table</figcaption>
-        </figure>
+        <Image src="/photos/running.jpg" alt="Samir racing in an MIT jersey" width={1200} height={1021} />
+        <Image src="/photos/trumpet.jpg" alt="Samir playing trumpet between two saxophonists" width={976} height={867} />
       </div>
     </>
   )

@@ -15,7 +15,7 @@ export default function Home() {
           </p>
           <div className="actions">
             <a className="button" href={RESUME} target="_blank" rel="noopener noreferrer">View resume</a>
-            <Link className="link" href="/open-source/">See my open source work</Link>
+            <Link className="link" href="/projects/">See my projects</Link>
           </div>
         </div>
         <Image src="/photos/portrait.jpg" alt="Samir by the Charles River with the Boston skyline behind"

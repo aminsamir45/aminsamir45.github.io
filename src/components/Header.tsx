@@ -8,7 +8,7 @@ import { RESUME } from '@/data'
 const pages = [
   { name: 'Bio', href: '/bio/' },
   { name: 'Experience', href: '/#experience' },
-  { name: 'Open source', href: '/open-source/' },
+  { name: 'Projects', href: '/projects/' },
   { name: 'Blog', href: '/blog/' },
 ]
 
